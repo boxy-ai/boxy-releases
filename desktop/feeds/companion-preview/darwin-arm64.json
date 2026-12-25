@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.34",
+  "currentRelease": "0.1.35",
   "releases": [
     {
-      "version": "0.1.34",
+      "version": "0.1.35",
       "updateTo": {
-        "version": "0.1.34",
-        "pub_date": "2026-12-24T04:25:18.000Z",
-        "notes": "Boxy Companion 0.1.34: Proactivity Whisper Notes, Friend System Level 2, stability fixes, and one-click in-place macOS auto-updates.",
-        "name": "Boxy Companion 0.1.34",
-        "url": "https://github.com/boxy-ai/boxy-releases/releases/download/companion-preview-v0.1.34/Boxy-Companion-0.1.34-arm64.zip"
+        "version": "0.1.35",
+        "pub_date": "2026-12-25T07:01:11.000Z",
+        "notes": "Boxy Companion 0.1.35: desktop reliability & focus-guide improvements, NSAppSleepDisabled heartbeat hardening, and baseline-calibrated life pulse freshness.",
+        "name": "Boxy Companion 0.1.35",
+        "url": "https://github.com/boxy-ai/boxy-releases/releases/download/companion-preview-v0.1.35/Boxy-Companion-0.1.35-arm64.zip"
       }
     }
   ]
