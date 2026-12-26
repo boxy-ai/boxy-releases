@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.36",
+  "currentRelease": "0.1.37",
   "releases": [
     {
-      "version": "0.1.36",
+      "version": "0.1.37",
       "updateTo": {
-        "version": "0.1.36",
-        "pub_date": "2026-12-25T19:25:01.000Z",
-        "notes": "Boxy Companion 0.1.36: automatic recovery & clearer guidance for WeChat owner_refused orphan workers, Level 2 v2 9-chapter synastry & Pro->Lite E2EE shared wholesome moments, and hardened cross-device friend sync.",
-        "name": "Boxy Companion 0.1.36",
-        "url": "https://github.com/boxy-ai/boxy-releases/releases/download/companion-preview-v0.1.36/Boxy-Companion-0.1.36-arm64.zip"
+        "version": "0.1.37",
+        "pub_date": "2026-12-26T09:02:34.000Z",
+        "notes": "Boxy Companion 0.1.37: Deep-edition L2 v3 bilateral 1v1 warm moments (up to 8 scenes), real LiuYue intersections & Ch.03/09 quality upgrades, WeChat import failure diagnostics & DB self-heal UI, and offline Pro peer-moments Deep unlock.",
+        "name": "Boxy Companion 0.1.37",
+        "url": "https://github.com/boxy-ai/boxy-releases/releases/download/companion-preview-v0.1.37/Boxy-Companion-0.1.37-arm64.zip"
       }
     }
   ]
