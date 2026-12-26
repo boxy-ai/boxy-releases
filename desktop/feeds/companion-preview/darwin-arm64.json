@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.37",
+  "currentRelease": "0.1.38",
   "releases": [
     {
-      "version": "0.1.37",
+      "version": "0.1.38",
       "updateTo": {
-        "version": "0.1.37",
-        "pub_date": "2026-12-26T09:02:34.000Z",
-        "notes": "Boxy Companion 0.1.37: Deep-edition L2 v3 bilateral 1v1 warm moments (up to 8 scenes), real LiuYue intersections & Ch.03/09 quality upgrades, WeChat import failure diagnostics & DB self-heal UI, and offline Pro peer-moments Deep unlock.",
-        "name": "Boxy Companion 0.1.37",
-        "url": "https://github.com/boxy-ai/boxy-releases/releases/download/companion-preview-v0.1.37/Boxy-Companion-0.1.37-arm64.zip"
+        "version": "0.1.38",
+        "pub_date": "2026-12-26T12:13:14.000Z",
+        "notes": "Boxy Companion 0.1.38: global auto-update banner across all views with 30m/focus checks & tray/dock badges, E2EE heartbeat L2 version & DMG upgrade prompt, explicit WeChat contact matching before Deep generation, Ch.02 Warm Moments & Pro phone completion push.",
+        "name": "Boxy Companion 0.1.38",
+        "url": "https://github.com/boxy-ai/boxy-releases/releases/download/companion-preview-v0.1.38/Boxy-Companion-0.1.38-arm64.zip"
       }
     }
   ]
