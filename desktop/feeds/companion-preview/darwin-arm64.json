@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.43",
+  "currentRelease": "0.1.44",
   "releases": [
     {
-      "version": "0.1.43",
+      "version": "0.1.44",
       "updateTo": {
-        "version": "0.1.43",
-        "pub_date": "2026-12-29T03:53:57.000Z",
-        "notes": "Boxy Companion 0.1.43: Quiet-Paper Desktop v2 UI polish (fixed popover focus ring & arrow clip, prior-day timeline, edge timestamps, guide handoff), off-main-thread db-worker, UserLifeModel + on-device bilingual macOS ASR, L2 privacy hardening, Blind Read & M9 Paywall v4 polish.",
-        "name": "Boxy Companion 0.1.43",
-        "url": "https://github.com/boxy-ai/boxy-releases/releases/download/companion-preview-v0.1.43/Boxy-Companion-Preview-0.1.43-arm64.zip"
+        "version": "0.1.44",
+        "pub_date": "2026-12-29T11:48:00.000Z",
+        "notes": "Boxy Companion 0.1.44: v2.6 Personal Full Read & L1/L2 Synastry upgrades (5-way Map-Reduce UserLifeModel, bilateral voice/anomaly/ritual corpus, per-friend long-voice ASR pre-warm, 2-way parallel L2, year-end calendar guard, CJK-Latin spacing, Sign Out entry, and outdated-Mac auto-update handoff).",
+        "name": "Boxy Companion 0.1.44",
+        "url": "https://github.com/boxy-ai/boxy-releases/releases/download/companion-preview-v0.1.44/Boxy-Companion-Preview-0.1.44-arm64.zip"
       }
     }
   ]
