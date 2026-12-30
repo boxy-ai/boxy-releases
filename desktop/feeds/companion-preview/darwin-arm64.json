@@ -1,14 +1,14 @@
 {
-  "currentRelease": "0.1.44",
+  "currentRelease": "0.1.45",
   "releases": [
     {
-      "version": "0.1.44",
+      "version": "0.1.45",
       "updateTo": {
-        "version": "0.1.44",
-        "pub_date": "2026-12-29T11:48:00.000Z",
-        "notes": "Boxy Companion 0.1.44: v2.6 Personal Full Read & L1/L2 Synastry upgrades (5-way Map-Reduce UserLifeModel, bilateral voice/anomaly/ritual corpus, per-friend long-voice ASR pre-warm, 2-way parallel L2, year-end calendar guard, CJK-Latin spacing, Sign Out entry, and outdated-Mac auto-update handoff).",
-        "name": "Boxy Companion 0.1.44",
-        "url": "https://github.com/boxy-ai/boxy-releases/releases/download/companion-preview-v0.1.44/Boxy-Companion-Preview-0.1.44-arm64.zip"
+        "version": "0.1.45",
+        "pub_date": "2026-12-30T03:59:52.000Z",
+        "notes": "Boxy Companion 0.1.45: instant WeChat Step 4->5 handoff upon login (300ms poll + immediate verifying progress before /history/refresh), Blind Read & Full Read quality polish (50y template & metaphor dedupe), and all v2.6 deep-read & synastry improvements.",
+        "name": "Boxy Companion 0.1.45",
+        "url": "https://github.com/boxy-ai/boxy-releases/releases/download/companion-preview-v0.1.45/Boxy-Companion-Preview-0.1.45-arm64.zip"
       }
     }
   ]
